@@ -2,7 +2,7 @@
   <defs>
     <linearGradient id="bgGrad" x1="0" y1="0" x2="700" y2="210" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#090d16"/>
-      <stop offset="50%" stop-color="#0f172a"/>
+      <stop offset="55%" stop-color="#0f172a"/>
       <stop offset="100%" stop-color="#090d16"/>
     </linearGradient>
     <linearGradient id="borderGlow" x1="0" y1="0" x2="700" y2="210" gradientUnits="userSpaceOnUse">
@@ -10,14 +10,19 @@
       <stop offset="50%" stop-color="#818cf8"/>
       <stop offset="100%" stop-color="#22d3ee"/>
     </linearGradient>
-    <radialGradient id="spotGlow" cx="15%" cy="35%" r="65%">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.24"/>
+    <radialGradient id="nnGlow" cx="80%" cy="50%" r="45%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"/>
       <stop offset="100%" stop-color="#090d16" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="orbGlow" cx="50%" cy="50%" r="50%">
+    <radialGradient id="pulseCyan" cx="50%" cy="50%" r="50%">
       <stop offset="0%" stop-color="#ffffff" stop-opacity="1"/>
-      <stop offset="40%" stop-color="#38bdf8" stop-opacity="0.9"/>
+      <stop offset="45%" stop-color="#38bdf8" stop-opacity="0.95"/>
       <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="pulseIndigo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="45%" stop-color="#818cf8" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
     </radialGradient>
     <filter id="neonBlur" x="-20%" y="-20%" width="140%" height="140%">
       <feGaussianBlur stdDeviation="4" result="blur"/>
@@ -28,70 +33,145 @@
     </filter>
   </defs>
 
+  <!-- Main Frame -->
   <rect x="4" y="4" width="692" height="202" rx="16" fill="url(#bgGrad)" stroke="url(#borderGlow)" stroke-width="2.5"/>
-  <rect x="4" y="4" width="692" height="202" rx="16" fill="url(#spotGlow)"/>
-  <rect x="14" y="14" width="672" height="182" rx="12" stroke="#38bdf8" stroke-opacity="0.18" stroke-width="1"/>
+  <rect x="4" y="4" width="692" height="202" rx="16" fill="url(#nnGlow)"/>
+  <rect x="14" y="14" width="672" height="182" rx="12" stroke="#38bdf8" stroke-opacity="0.16" stroke-width="1"/>
 
+  <!-- Subtle Background Stars -->
   <g fill="#38bdf8">
-    <circle cx="480" cy="34" r="1.5" opacity="0.5"><animate attributeName="opacity" values="0.2;0.9;0.2" dur="3s" repeatCount="indefinite"/></circle>
-    <circle cx="550" cy="26" r="1.2" opacity="0.4"><animate attributeName="opacity" values="0.8;0.1;0.8" dur="2.4s" repeatCount="indefinite"/></circle>
-    <circle cx="620" cy="42" r="2" opacity="0.6"><animate attributeName="opacity" values="0.2;1;0.2" dur="3.6s" repeatCount="indefinite"/></circle>
-    <circle cx="665" cy="28" r="1.2" opacity="0.5"/>
-    <circle cx="515" cy="72" r="1.2" opacity="0.4"/>
-    <circle cx="595" cy="65" r="1.5" opacity="0.7"><animate attributeName="opacity" values="0.3;1;0.3" dur="2.8s" repeatCount="indefinite"/></circle>
-    <circle cx="655" cy="80" r="1.3" opacity="0.5"/>
-    <circle cx="460" cy="112" r="1.3" opacity="0.4"/>
-    <circle cx="545" cy="120" r="1.8" opacity="0.6"><animate attributeName="opacity" values="0.9;0.2;0.9" dur="3.2s" repeatCount="indefinite"/></circle>
-    <circle cx="615" cy="108" r="1.2" opacity="0.5"/>
-    <circle cx="670" cy="128" r="1.5" opacity="0.6"/>
-    <circle cx="495" cy="165" r="1.4" opacity="0.4"/>
-    <circle cx="575" cy="172" r="1.2" opacity="0.5"/>
-    <circle cx="645" cy="160" r="2" opacity="0.7"><animate attributeName="opacity" values="0.2;0.9;0.2" dur="2.6s" repeatCount="indefinite"/></circle>
+    <circle cx="445" cy="28" r="1.2" opacity="0.4"><animate attributeName="opacity" values="0.2;0.8;0.2" dur="3s" repeatCount="indefinite"/></circle>
+    <circle cx="515" cy="24" r="1.5" opacity="0.5"><animate attributeName="opacity" values="0.7;0.1;0.7" dur="2.5s" repeatCount="indefinite"/></circle>
+    <circle cx="670" cy="34" r="1.4" opacity="0.6"><animate attributeName="opacity" values="0.2;0.9;0.2" dur="3.4s" repeatCount="indefinite"/></circle>
+    <circle cx="455" cy="182" r="1.3" opacity="0.4"/>
+    <circle cx="668" cy="176" r="1.5" opacity="0.5"><animate attributeName="opacity" values="0.8;0.2;0.8" dur="2.9s" repeatCount="indefinite"/></circle>
   </g>
 
-  <path d="M585 38 L587 44 L593 46 L587 48 L585 54 L583 48 L577 46 L583 44 Z" fill="#7dd3fc" opacity="0.85">
-    <animate attributeName="opacity" values="0.3;1;0.3" dur="2.5s" repeatCount="indefinite"/>
-  </path>
-  <path d="M655 110 L656.5 114 L660.5 115.5 L656.5 117 L655 121 L653.5 117 L649.5 115.5 L653.5 114 Z" fill="#a5b4fc" opacity="0.8">
-    <animate attributeName="opacity" values="0.9;0.2;0.9" dur="3.1s" repeatCount="indefinite"/>
-  </path>
+  <!-- NEURAL NETWORK SYNAPSES (3 Input -> 4 Hidden -> 2 Output) -->
+  <!-- Input (x=475: y=55, 105, 155) to Hidden (x=565: y=40, 83, 127, 170) -->
+  <g stroke="#38bdf8" stroke-width="1" stroke-opacity="0.24">
+    <line x1="475" y1="55" x2="565" y2="40"/>
+    <line x1="475" y1="55" x2="565" y2="83"/>
+    <line x1="475" y1="55" x2="565" y2="127"/>
+    <line x1="475" y1="55" x2="565" y2="170"/>
 
-  <!-- Curved Shooting Star Track 1 (Left to Right) -->
-  <path d="M 10 55 Q 240 5 490 65" stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.32" fill="none"/>
-  <circle r="10" fill="url(#orbGlow)">
-    <animateMotion path="M 10 55 Q 240 5 490 65" dur="3.8s" repeatCount="indefinite"/>
+    <line x1="475" y1="105" x2="565" y2="40"/>
+    <line x1="475" y1="105" x2="565" y2="83"/>
+    <line x1="475" y1="105" x2="565" y2="127"/>
+    <line x1="475" y1="105" x2="565" y2="170"/>
+
+    <line x1="475" y1="155" x2="565" y2="40"/>
+    <line x1="475" y1="155" x2="565" y2="83"/>
+    <line x1="475" y1="155" x2="565" y2="127"/>
+    <line x1="475" y1="155" x2="565" y2="170"/>
+  </g>
+
+  <!-- Hidden (x=565: y=40, 83, 127, 170) to Output (x=645: y=75, 135) -->
+  <g stroke="#818cf8" stroke-width="1.2" stroke-opacity="0.28">
+    <line x1="565" y1="40" x2="645" y2="75"/>
+    <line x1="565" y1="40" x2="645" y2="135"/>
+    <line x1="565" y1="83" x2="645" y2="75"/>
+    <line x1="565" y1="83" x2="645" y2="135"/>
+    <line x1="565" y1="127" x2="645" y2="75"/>
+    <line x1="565" y1="127" x2="645" y2="135"/>
+    <line x1="565" y1="170" x2="645" y2="75"/>
+    <line x1="565" y1="170" x2="645" y2="135"/>
+  </g>
+
+  <!-- LIVE DATA PULSES TRAVELING THROUGH NETWORK -->
+  <!-- Layer 1 -> Layer 2 Pulses -->
+  <circle r="5" fill="url(#pulseCyan)">
+    <animateMotion path="M 475 55 L 565 40" dur="1.8s" repeatCount="indefinite"/>
   </circle>
-  <circle r="3" fill="#ffffff" filter="url(#neonBlur)">
-    <animateMotion path="M 10 55 Q 240 5 490 65" dur="3.8s" repeatCount="indefinite"/>
+  <circle r="5" fill="url(#pulseCyan)">
+    <animateMotion path="M 475 55 L 565 127" dur="2.3s" begin="0.4s" repeatCount="indefinite"/>
+  </circle>
+  <circle r="5" fill="url(#pulseCyan)">
+    <animateMotion path="M 475 105 L 565 83" dur="1.6s" begin="0.2s" repeatCount="indefinite"/>
+  </circle>
+  <circle r="5" fill="url(#pulseCyan)">
+    <animateMotion path="M 475 105 L 565 170" dur="2.1s" begin="0.8s" repeatCount="indefinite"/>
+  </circle>
+  <circle r="5" fill="url(#pulseCyan)">
+    <animateMotion path="M 475 155 L 565 83" dur="2.4s" begin="0.5s" repeatCount="indefinite"/>
+  </circle>
+  <circle r="5" fill="url(#pulseCyan)">
+    <animateMotion path="M 475 155 L 565 170" dur="1.9s" begin="0.1s" repeatCount="indefinite"/>
   </circle>
 
-  <!-- Curved Shooting Star Track 2 (Right to Left) -->
-  <path d="M 690 155 Q 450 195 210 140" stroke="#818cf8" stroke-width="1" stroke-opacity="0.25" fill="none"/>
-  <circle r="8" fill="url(#orbGlow)">
-    <animateMotion path="M 690 155 Q 450 195 210 140" dur="4.6s" repeatCount="indefinite"/>
+  <!-- Layer 2 -> Layer 3 Pulses -->
+  <circle r="5.5" fill="url(#pulseIndigo)">
+    <animateMotion path="M 565 40 L 645 75" dur="1.7s" begin="0.3s" repeatCount="indefinite"/>
   </circle>
-  <circle r="2.5" fill="#e0f2fe" filter="url(#neonBlur)">
-    <animateMotion path="M 690 155 Q 450 195 210 140" dur="4.6s" repeatCount="indefinite"/>
+  <circle r="5.5" fill="url(#pulseIndigo)">
+    <animateMotion path="M 565 83 L 645 75" dur="2.0s" begin="0.9s" repeatCount="indefinite"/>
+  </circle>
+  <circle r="5.5" fill="url(#pulseIndigo)">
+    <animateMotion path="M 565 127 L 645 135" dur="1.6s" begin="0.6s" repeatCount="indefinite"/>
+  </circle>
+  <circle r="5.5" fill="url(#pulseIndigo)">
+    <animateMotion path="M 565 170 L 645 135" dur="2.2s" begin="0.2s" repeatCount="indefinite"/>
   </circle>
 
-  <text x="32" y="50" fill="#94a3b8" font-family="Fira Code, monospace" font-size="14" font-weight="600">@vishaltilokani</text>
-  <text x="32" y="92" fill="#38bdf8" font-family="Segoe UI, Ubuntu, sans-serif" font-size="38" font-weight="800" filter="url(#neonBlur)">Vishal Tilokani</text>
-  <text x="32" y="122" fill="#e2e8f0" font-family="Segoe UI, Ubuntu, sans-serif" font-size="15">Final-Year BTech AI Student | Data Analytics, ML &amp; Python</text>
+  <!-- NEURAL NETWORK NODES -->
+  <!-- Input Layer Nodes -->
+  <g fill="#090d16" stroke="#38bdf8" stroke-width="2">
+    <circle cx="475" cy="55" r="7"><animate attributeName="r" values="6.5;8;6.5" dur="2s" repeatCount="indefinite"/></circle>
+    <circle cx="475" cy="105" r="7"><animate attributeName="r" values="6.5;8;6.5" dur="2.4s" repeatCount="indefinite"/></circle>
+    <circle cx="475" cy="155" r="7"><animate attributeName="r" values="6.5;8;6.5" dur="1.9s" repeatCount="indefinite"/></circle>
+  </g>
+  <g fill="#38bdf8">
+    <circle cx="475" cy="55" r="2.5"/>
+    <circle cx="475" cy="105" r="2.5"/>
+    <circle cx="475" cy="155" r="2.5"/>
+  </g>
 
-  <g font-family="Fira Code, monospace" font-size="12" fill="#7dd3fc">
-    <rect x="32" y="144" width="84" height="28" rx="14" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.6"/>
-    <text x="74" y="162" text-anchor="middle">Python</text>
+  <!-- Hidden Layer Nodes -->
+  <g fill="#090d16" stroke="#818cf8" stroke-width="2">
+    <circle cx="565" cy="40" r="6.5"><animate attributeName="stroke-opacity" values="0.5;1;0.5" dur="1.8s" repeatCount="indefinite"/></circle>
+    <circle cx="565" cy="83" r="6.5"><animate attributeName="stroke-opacity" values="1;0.5;1" dur="2.1s" repeatCount="indefinite"/></circle>
+    <circle cx="565" cy="127" r="6.5"><animate attributeName="stroke-opacity" values="0.5;1;0.5" dur="1.7s" repeatCount="indefinite"/></circle>
+    <circle cx="565" cy="170" r="6.5"><animate attributeName="stroke-opacity" values="1;0.5;1" dur="2.3s" repeatCount="indefinite"/></circle>
+  </g>
+  <g fill="#a5b4fc">
+    <circle cx="565" cy="40" r="2.2"/>
+    <circle cx="565" cy="83" r="2.2"/>
+    <circle cx="565" cy="127" r="2.2"/>
+    <circle cx="565" cy="170" r="2.2"/>
+  </g>
 
-    <rect x="126" y="144" width="84" height="28" rx="14" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.6"/>
-    <text x="168" y="162" text-anchor="middle">Pandas</text>
+  <!-- Output Layer Nodes -->
+  <g fill="#090d16" stroke="#22d3ee" stroke-width="2.5" filter="url(#neonBlur)">
+    <circle cx="645" cy="75" r="8.5"><animate attributeName="r" values="8;10;8" dur="2s" repeatCount="indefinite"/></circle>
+    <circle cx="645" cy="135" r="8.5"><animate attributeName="r" values="10;8;10" dur="2s" repeatCount="indefinite"/></circle>
+  </g>
+  <g fill="#ffffff">
+    <circle cx="645" cy="75" r="3"/>
+    <circle cx="645" cy="135" r="3"/>
+  </g>
 
-    <rect x="220" y="144" width="118" height="28" rx="14" fill="#0f172a" stroke="#818cf8" stroke-opacity="0.6"/>
-    <text x="279" y="162" text-anchor="middle">Scikit-Learn</text>
+  <!-- Label under Neural Net -->
+  <text x="560" y="191" text-anchor="middle" fill="#64748b" font-family="Fira Code, monospace" font-size="9.5" letter-spacing="1.2">ANN // 3-4-2 LIVE INFERENCE</text>
 
-    <rect x="348" y="144" width="68" height="28" rx="14" fill="#0f172a" stroke="#818cf8" stroke-opacity="0.6"/>
-    <text x="382" y="162" text-anchor="middle">ANN</text>
+  <!-- LEFT SIDE: Handle, Name, Bio & Skill Pills -->
+  <text x="28" y="46" fill="#94a3b8" font-family="Fira Code, monospace" font-size="13.5" font-weight="600">@vishaltilokani</text>
+  <text x="28" y="88" fill="#38bdf8" font-family="Segoe UI, Ubuntu, sans-serif" font-size="36" font-weight="800" filter="url(#neonBlur)">Vishal Tilokani</text>
+  <text x="28" y="116" fill="#e2e8f0" font-family="Segoe UI, Ubuntu, sans-serif" font-size="14">Final-Year BTech AI Student | Data Analytics &amp; ML</text>
 
-    <rect x="426" y="144" width="84" height="28" rx="14" fill="#0f172a" stroke="#22d3ee" stroke-opacity="0.6"/>
-    <text x="468" y="162" text-anchor="middle">MATLAB</text>
+  <g font-family="Fira Code, monospace" font-size="11.5" fill="#7dd3fc">
+    <rect x="28" y="140" width="76" height="26" rx="13" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.6"/>
+    <text x="66" y="157" text-anchor="middle">Python</text>
+
+    <rect x="112" y="140" width="76" height="26" rx="13" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.6"/>
+    <text x="150" y="157" text-anchor="middle">Pandas</text>
+
+    <rect x="196" y="140" width="110" height="26" rx="13" fill="#0f172a" stroke="#818cf8" stroke-opacity="0.6"/>
+    <text x="251" y="157" text-anchor="middle">Scikit-Learn</text>
+
+    <rect x="314" y="140" width="58" height="26" rx="13" fill="#0f172a" stroke="#818cf8" stroke-opacity="0.6"/>
+    <text x="343" y="157" text-anchor="middle">ANN</text>
+
+    <rect x="380" y="140" width="74" height="26" rx="13" fill="#0f172a" stroke="#22d3ee" stroke-opacity="0.6"/>
+    <text x="417" y="157" text-anchor="middle">MATLAB</text>
   </g>
 </svg>
