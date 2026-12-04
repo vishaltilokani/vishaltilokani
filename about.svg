@@ -1,18 +1,18 @@
-<svg width="900" height="215" viewBox="0 0 900 215" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="900" height="225" viewBox="0 0 900 225" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="cardBg" x1="0" y1="0" x2="900" y2="215" gradientUnits="userSpaceOnUse">
+    <linearGradient id="cardBg" x1="0" y1="0" x2="900" y2="225" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#090d16"/>
-      <stop offset="60%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#0f172a"/>
       <stop offset="100%" stop-color="#090d16"/>
     </linearGradient>
-    <linearGradient id="cardBorder" x1="0" y1="0" x2="900" y2="215" gradientUnits="userSpaceOnUse">
+    <linearGradient id="cardBorder" x1="0" y1="0" x2="900" y2="225" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.65"/>
       <stop offset="50%" stop-color="#818cf8" stop-opacity="0.65"/>
       <stop offset="100%" stop-color="#22d3ee" stop-opacity="0.65"/>
     </linearGradient>
-    <radialGradient id="annHalo" cx="82%" cy="50%" r="42%">
+    <radialGradient id="centerGlow" cx="50%" cy="52%" r="48%">
       <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"/>
-      <stop offset="60%" stop-color="#818cf8" stop-opacity="0.08"/>
+      <stop offset="55%" stop-color="#818cf8" stop-opacity="0.1"/>
       <stop offset="100%" stop-color="#090d16" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="signalCyan" cx="50%" cy="50%" r="50%">
@@ -34,104 +34,105 @@
     </filter>
   </defs>
 
-  <!-- Card Base & Glow -->
-  <rect x="4" y="4" width="892" height="207" rx="16" fill="url(#cardBg)" stroke="url(#cardBorder)" stroke-width="1.8"/>
-  <rect x="4" y="4" width="892" height="207" rx="16" fill="url(#annHalo)"/>
+  <!-- Base Card -->
+  <rect x="4" y="4" width="892" height="217" rx="16" fill="url(#cardBg)" stroke="url(#cardBorder)" stroke-width="1.8"/>
+  <rect x="4" y="4" width="892" height="217" rx="16" fill="url(#centerGlow)"/>
 
-  <!-- RIGHT BACKGROUND: GLOWING ANN (Zero Overlap with Text) -->
-  <!-- Connections: Input(645) -> Hidden(745) -->
-  <g stroke="#38bdf8" stroke-width="1.1" stroke-opacity="0.26">
-    <line x1="645" y1="48" x2="745" y2="34"/>
-    <line x1="645" y1="48" x2="745" y2="82"/>
-    <line x1="645" y1="48" x2="745" y2="130"/>
-    <line x1="645" y1="48" x2="745" y2="178"/>
+  <!-- CENTERED BACKGROUND ANN (x=250 to 650, Centered Behind Content) -->
+  <g opacity="0.45">
+    <!-- Input (x=260) -> Hidden (x=450) -->
+    <g stroke="#38bdf8" stroke-width="1.3" stroke-opacity="0.35">
+      <line x1="260" y1="55" x2="450" y2="38"/>
+      <line x1="260" y1="55" x2="450" y2="88"/>
+      <line x1="260" y1="55" x2="450" y2="138"/>
+      <line x1="260" y1="55" x2="450" y2="188"/>
 
-    <line x1="645" y1="106" x2="745" y2="34"/>
-    <line x1="645" y1="106" x2="745" y2="82"/>
-    <line x1="645" y1="106" x2="745" y2="130"/>
-    <line x1="645" y1="106" x2="745" y2="178"/>
+      <line x1="260" y1="115" x2="450" y2="38"/>
+      <line x1="260" y1="115" x2="450" y2="88"/>
+      <line x1="260" y1="115" x2="450" y2="138"/>
+      <line x1="260" y1="115" x2="450" y2="188"/>
 
-    <line x1="645" y1="164" x2="745" y2="34"/>
-    <line x1="645" y1="164" x2="745" y2="82"/>
-    <line x1="645" y1="164" x2="745" y2="130"/>
-    <line x1="645" y1="164" x2="745" y2="178"/>
+      <line x1="260" y1="175" x2="450" y2="38"/>
+      <line x1="260" y1="175" x2="450" y2="88"/>
+      <line x1="260" y1="175" x2="450" y2="138"/>
+      <line x1="260" y1="175" x2="450" y2="188"/>
+    </g>
+
+    <!-- Hidden (x=450) -> Output (x=640) -->
+    <g stroke="#818cf8" stroke-width="1.3" stroke-opacity="0.35">
+      <line x1="450" y1="38" x2="640" y2="80"/>
+      <line x1="450" y1="38" x2="640" y2="150"/>
+      <line x1="450" y1="88" x2="640" y2="80"/>
+      <line x1="450" y1="88" x2="640" y2="150"/>
+      <line x1="450" y1="138" x2="640" y2="80"/>
+      <line x1="450" y1="138" x2="640" y2="150"/>
+      <line x1="450" y1="188" x2="640" y2="80"/>
+      <line x1="450" y1="188" x2="640" y2="150"/>
+    </g>
+
+    <!-- Moving Signal Pulses -->
+    <circle r="6" fill="url(#signalCyan)">
+      <animateMotion path="M 260 55 L 450 38" dur="1.9s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="6" fill="url(#signalCyan)">
+      <animateMotion path="M 260 55 L 450 138" dur="2.4s" begin="0.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="6" fill="url(#signalCyan)">
+      <animateMotion path="M 260 115 L 450 88" dur="1.7s" begin="0.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="6" fill="url(#signalCyan)">
+      <animateMotion path="M 260 115 L 450 188" dur="2.2s" begin="0.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="6" fill="url(#signalCyan)">
+      <animateMotion path="M 260 175 L 450 88" dur="2.5s" begin="0.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="6" fill="url(#signalCyan)">
+      <animateMotion path="M 260 175 L 450 188" dur="2.0s" begin="0.1s" repeatCount="indefinite"/>
+    </circle>
+
+    <circle r="6.5" fill="url(#signalIndigo)">
+      <animateMotion path="M 450 38 L 640 80" dur="1.8s" begin="0.3s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="6.5" fill="url(#signalIndigo)">
+      <animateMotion path="M 450 88 L 640 80" dur="2.1s" begin="0.9s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="6.5" fill="url(#signalIndigo)">
+      <animateMotion path="M 450 138 L 640 150" dur="1.7s" begin="0.6s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="6.5" fill="url(#signalIndigo)">
+      <animateMotion path="M 450 188 L 640 150" dur="2.3s" begin="0.2s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Nodes -->
+    <g fill="#090d16" stroke="#38bdf8" stroke-width="2" filter="url(#glow)">
+      <circle cx="260" cy="55" r="8"/>
+      <circle cx="260" cy="115" r="8"/>
+      <circle cx="260" cy="175" r="8"/>
+    </g>
+    <g fill="#090d16" stroke="#818cf8" stroke-width="2" filter="url(#glow)">
+      <circle cx="450" cy="38" r="7.5"/>
+      <circle cx="450" cy="88" r="7.5"/>
+      <circle cx="450" cy="138" r="7.5"/>
+      <circle cx="450" cy="188" r="7.5"/>
+    </g>
+    <g fill="#090d16" stroke="#22d3ee" stroke-width="2.5" filter="url(#glow)">
+      <circle cx="640" cy="80" r="9.5"><animate attributeName="r" values="9;11;9" dur="2s" repeatCount="indefinite"/></circle>
+      <circle cx="640" cy="150" r="9.5"><animate attributeName="r" values="11;9;11" dur="2s" repeatCount="indefinite"/></circle>
+    </g>
   </g>
 
-  <!-- Connections: Hidden(745) -> Output(840) -->
-  <g stroke="#818cf8" stroke-width="1.2" stroke-opacity="0.3">
-    <line x1="745" y1="34" x2="840" y2="74"/>
-    <line x1="745" y1="34" x2="840" y2="138"/>
-    <line x1="745" y1="82" x2="840" y2="74"/>
-    <line x1="745" y1="82" x2="840" y2="138"/>
-    <line x1="745" y1="130" x2="840" y2="74"/>
-    <line x1="745" y1="130" x2="840" y2="138"/>
-    <line x1="745" y1="178" x2="840" y2="74"/>
-    <line x1="745" y1="178" x2="840" y2="138"/>
-  </g>
+  <!-- FOREGROUND GLASS OVERLAY FOR CRISP READABILITY -->
+  <rect x="24" y="54" width="852" height="154" rx="12" fill="#090d16" fill-opacity="0.58"/>
 
-  <!-- Animated Signal Pulses -->
-  <circle r="5" fill="url(#signalCyan)">
-    <animateMotion path="M 645 48 L 745 34" dur="1.7s" repeatCount="indefinite"/>
-  </circle>
-  <circle r="5" fill="url(#signalCyan)">
-    <animateMotion path="M 645 48 L 745 130" dur="2.2s" begin="0.4s" repeatCount="indefinite"/>
-  </circle>
-  <circle r="5" fill="url(#signalCyan)">
-    <animateMotion path="M 645 106 L 745 82" dur="1.6s" begin="0.2s" repeatCount="indefinite"/>
-  </circle>
-  <circle r="5" fill="url(#signalCyan)">
-    <animateMotion path="M 645 106 L 745 178" dur="2.1s" begin="0.7s" repeatCount="indefinite"/>
-  </circle>
-  <circle r="5" fill="url(#signalCyan)">
-    <animateMotion path="M 645 164 L 745 82" dur="2.3s" begin="0.5s" repeatCount="indefinite"/>
-  </circle>
-  <circle r="5" fill="url(#signalCyan)">
-    <animateMotion path="M 645 164 L 745 178" dur="1.8s" begin="0.1s" repeatCount="indefinite"/>
-  </circle>
+  <!-- HEADER -->
+  <text x="450" y="36" text-anchor="middle" fill="#38bdf8" font-family="Segoe UI, Ubuntu, sans-serif" font-size="20" font-weight="800" letter-spacing="0.5" filter="url(#glow)">✦ ABOUT ME ✦</text>
 
-  <circle r="5.5" fill="url(#signalIndigo)">
-    <animateMotion path="M 745 34 L 840 74" dur="1.7s" begin="0.3s" repeatCount="indefinite"/>
-  </circle>
-  <circle r="5.5" fill="url(#signalIndigo)">
-    <animateMotion path="M 745 82 L 840 74" dur="2.0s" begin="0.8s" repeatCount="indefinite"/>
-  </circle>
-  <circle r="5.5" fill="url(#signalIndigo)">
-    <animateMotion path="M 745 130 L 840 138" dur="1.6s" begin="0.6s" repeatCount="indefinite"/>
-  </circle>
-  <circle r="5.5" fill="url(#signalIndigo)">
-    <animateMotion path="M 745 178 L 840 138" dur="2.2s" begin="0.2s" repeatCount="indefinite"/>
-  </circle>
-
-  <!-- Nodes -->
-  <g fill="#090d16" stroke="#38bdf8" stroke-width="2" filter="url(#glow)">
-    <circle cx="645" cy="48" r="7"/>
-    <circle cx="645" cy="106" r="7"/>
-    <circle cx="645" cy="164" r="7"/>
-  </g>
-  <g fill="#090d16" stroke="#818cf8" stroke-width="2" filter="url(#glow)">
-    <circle cx="745" cy="34" r="6.5"/>
-    <circle cx="745" cy="82" r="6.5"/>
-    <circle cx="745" cy="130" r="6.5"/>
-    <circle cx="745" cy="178" r="6.5"/>
-  </g>
-  <g fill="#090d16" stroke="#22d3ee" stroke-width="2.5" filter="url(#glow)">
-    <circle cx="840" cy="74" r="8.5"><animate attributeName="r" values="8;10;8" dur="2s" repeatCount="indefinite"/></circle>
-    <circle cx="840" cy="138" r="8.5"><animate attributeName="r" values="10;8;10" dur="2s" repeatCount="indefinite"/></circle>
-  </g>
-  <circle cx="840" cy="74" r="3" fill="#ffffff"/>
-  <circle cx="840" cy="138" r="3" fill="#ffffff"/>
-
-  <text x="742" y="198" text-anchor="middle" fill="#64748b" font-family="Fira Code, monospace" font-size="10" letter-spacing="1.2">NEURAL ENGINE // ACTIVE</text>
-
-  <!-- LEFT TEXT: ABOUT ME (Clean, Crisp, Zero Overlap) -->
-  <text x="28" y="38" fill="#38bdf8" font-family="Segoe UI, Ubuntu, sans-serif" font-size="19" font-weight="700" filter="url(#glow)">✦ About Me</text>
-  <line x1="28" y1="50" x2="585" y2="50" stroke="#1e293b" stroke-width="1.2"/>
-
-  <g font-family="Segoe UI, Ubuntu, sans-serif" font-size="13.5" fill="#cbd5e1">
-    <text x="28" y="78">🔭 <tspan fill="#ffffff" font-weight="700">Currently working on:</tspan> End-to-end Data Analytics, ML &amp; AI automation</text>
-    <text x="28" y="108">🌱 <tspan fill="#ffffff" font-weight="700">Passionate about:</tspan> Data Visualization, Predictive Modeling &amp; Neural Networks</text>
-    <text x="28" y="138">💼 <tspan fill="#ffffff" font-weight="700">Looking for:</tspan> 3-month On-Site Internships in <tspan fill="#38bdf8" font-weight="600">Data Analytics, AI/ML &amp; SWE</tspan></text>
-    <text x="28" y="168">🎓 <tspan fill="#ffffff" font-weight="700">Education:</tspan> B.Tech in Artificial Intelligence — RAIT (Batch 2027)</text>
-    <text x="28" y="194">🏅 <tspan fill="#ffffff" font-weight="700">Certifications:</tspan> AWS Cloud Foundations &amp; Data Analytics Job Simulations</text>
+  <!-- CENTERED TEXT LINES -->
+  <g text-anchor="middle" font-family="Segoe UI, Ubuntu, sans-serif" font-size="14" fill="#e2e8f0">
+    <text x="450" y="80">🔭 <tspan fill="#ffffff" font-weight="700">Currently working on:</tspan> End-to-end Data Analytics, Machine Learning &amp; AI automation projects</text>
+    <text x="450" y="110">🌱 <tspan fill="#ffffff" font-weight="700">Passionate about:</tspan> Data Visualization, Predictive Modeling &amp; Artificial Neural Networks (ANN)</text>
+    <text x="450" y="140">💼 <tspan fill="#ffffff" font-weight="700">Looking for:</tspan> 3-month On-Site Internships in <tspan fill="#38bdf8" font-weight="700">Data Analytics, AI/ML &amp; Software Engineering</tspan></text>
+    <text x="450" y="170">🎓 <tspan fill="#ffffff" font-weight="700">Education:</tspan> B.Tech in Artificial Intelligence — Ramrao Adik Institute of Technology (Batch 2027)</text>
+    <text x="450" y="196">🏅 <tspan fill="#ffffff" font-weight="700">Certifications:</tspan> AWS Cloud Foundations &amp; Data Analytics Job Simulations</text>
   </g>
 </svg>
