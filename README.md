@@ -57,18 +57,8 @@
 ### ✦ Featured Projects
 
 <div align="center">
-  <a href="https://github.com/vishaltilokani/supply-chain-performance-analysis">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=vishaltilokani&repo=supply-chain-performance-analysis&bg_color=090d16&title_color=38bdf8&text_color=cbd5e1&icon_color=38bdf8&border_color=38bdf8&border_radius=12" alt="Supply Chain Performance Analysis" />
-  </a>
-  <a href="https://github.com/vishaltilokani/signature-verification-ann">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=vishaltilokani&repo=signature-verification-ann&bg_color=090d16&title_color=38bdf8&text_color=cbd5e1&icon_color=38bdf8&border_color=818cf8&border_radius=12" alt="Signature Verification ANN" />
-  </a>
-  <br/>
-  <a href="https://github.com/vishaltilokani/AI-SOC-Copilot">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=vishaltilokani&repo=AI-SOC-Copilot&bg_color=090d16&title_color=38bdf8&text_color=cbd5e1&icon_color=38bdf8&border_color=818cf8&border_radius=12" alt="AI-SOC-Copilot" />
-  </a>
-  <a href="https://github.com/vishaltilokani/DYMART">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=vishaltilokani&repo=DYMART&bg_color=090d16&title_color=38bdf8&text_color=cbd5e1&icon_color=38bdf8&border_color=38bdf8&border_radius=12" alt="DYMART" />
+  <a href="https://github.com/vishaltilokani?tab=repositories">
+    <img src="./projects.svg" alt="Featured Projects" width="100%" />
   </a>
 </div>
 
