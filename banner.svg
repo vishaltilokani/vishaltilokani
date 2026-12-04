@@ -1,0 +1,67 @@
+<svg width="900" height="220" viewBox="0 0 900 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="900" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090d16"/>
+      <stop offset="50%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#090d16"/>
+    </linearGradient>
+    <linearGradient id="borderGlow" x1="0" y1="0" x2="900" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+    <radialGradient id="spotGlow" cx="25%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#090d16" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="neonBlur" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect x="6" y="6" width="888" height="208" rx="18" fill="url(#bgGrad)" stroke="url(#borderGlow)" stroke-width="2.5"/>
+  <rect x="6" y="6" width="888" height="208" rx="18" fill="url(#spotGlow)"/>
+
+  <g fill="#38bdf8" opacity="0.45">
+    <circle cx="640" cy="36" r="1.5"/><circle cx="710" cy="28" r="1"/><circle cx="790" cy="44" r="2"/>
+    <circle cx="845" cy="30" r="1.2"/><circle cx="675" cy="75" r="1.2"/><circle cx="755" cy="68" r="1.5"/>
+    <circle cx="825" cy="82" r="1"/><circle cx="620" cy="115" r="1.3"/><circle cx="705" cy="122" r="1.8"/>
+    <circle cx="785" cy="110" r="1.2"/><circle cx="855" cy="130" r="1.5"/><circle cx="655" cy="168" r="1.4"/>
+    <circle cx="740" cy="175" r="1"/><circle cx="815" cy="162" r="2"/><circle cx="865" cy="185" r="1.2"/>
+    <circle cx="480" cy="32" r="1.2"/><circle cx="545" cy="48" r="1.6"/><circle cx="515" cy="180" r="1.3"/>
+  </g>
+
+  <path d="M760 40 L762 46 L768 48 L762 50 L760 56 L758 50 L752 48 L758 46 Z" fill="#7dd3fc" opacity="0.85"/>
+  <path d="M835 112 L836.5 116 L840.5 117.5 L836.5 119 L835 123 L833.5 119 L829.5 117.5 L833.5 116 Z" fill="#a5b4fc" opacity="0.8"/>
+  <path d="M685 152 L686.5 156 L690.5 157.5 L686.5 159 L685 163 L683.5 159 L679.5 157.5 L683.5 156 Z" fill="#38bdf8" opacity="0.75"/>
+
+  <path d="M 190 48 Q 340 20 490 62" stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.35" fill="none"/>
+
+  <circle cx="105" cy="105" r="56" fill="#0f172a" stroke="url(#borderGlow)" stroke-width="3" filter="url(#neonBlur)"/>
+  <text x="105" y="118" text-anchor="middle" fill="#38bdf8" font-family="Segoe UI, Ubuntu, sans-serif" font-size="36" font-weight="800">VT</text>
+
+  <text x="190" y="54" fill="#94a3b8" font-family="Fira Code, monospace" font-size="14" font-weight="600">@vishaltilokani</text>
+  <text x="190" y="96" fill="#38bdf8" font-family="Segoe UI, Ubuntu, sans-serif" font-size="38" font-weight="800" filter="url(#neonBlur)">Vishal Tilokani</text>
+  <text x="190" y="126" fill="#e2e8f0" font-family="Segoe UI, Ubuntu, sans-serif" font-size="15">Final-Year BTech AI Student | Data Analytics, ML &amp; Python</text>
+
+  <g font-family="Fira Code, monospace" font-size="12" fill="#7dd3fc">
+    <rect x="190" y="148" width="84" height="28" rx="14" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.6"/>
+    <text x="232" y="166" text-anchor="middle">Python</text>
+
+    <rect x="284" y="148" width="84" height="28" rx="14" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.6"/>
+    <text x="326" y="166" text-anchor="middle">Pandas</text>
+
+    <rect x="378" y="148" width="118" height="28" rx="14" fill="#0f172a" stroke="#818cf8" stroke-opacity="0.6"/>
+    <text x="437" y="166" text-anchor="middle">Scikit-Learn</text>
+
+    <rect x="506" y="148" width="68" height="28" rx="14" fill="#0f172a" stroke="#818cf8" stroke-opacity="0.6"/>
+    <text x="540" y="166" text-anchor="middle">ANN</text>
+
+    <rect x="584" y="148" width="84" height="28" rx="14" fill="#0f172a" stroke="#22d3ee" stroke-opacity="0.6"/>
+    <text x="626" y="166" text-anchor="middle">MATLAB</text>
+  </g>
+</svg>
