@@ -1,16 +1,15 @@
-<!-- Glowing Dark Neon Header -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:161b22,100:0d1117&height=140&section=header&text=Vishal%20Tilokani&fontSize=44&fontColor=38bdf8&fontAlignY=45&desc=Final-Year%20BTech%20AI%20Student%20%7C%20Data%20Analytics%20%26%20ML%20Engineer&descAlignY=72&descSize=16&descColor=94a3b8&stroke=38bdf8&strokeWidth=2" width="100%" />
+  <a href="https://github.com/vishaltilokani">
+    <img src="./banner.svg" alt="Vishal Tilokani Banner" width="100%" />
+  </a>
 </div>
 
-<!-- Animated Neon Typing Line -->
 <p align="center">
   <a href="https://github.com/vishaltilokani">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+Predictive+Models+%26+Data-Driven+Solutions;Python+%7C+Pandas+%7C+Scikit-Learn+%7C+ANN+%7C+Data+Analytics;Seeking+3-Month+On-Site+AI%2FML+%26+Data+Analytics+Internship" alt="Typing SVG" />
   </a>
 </p>
 
-<!-- Glowing Social Buttons -->
 <p align="center">
   <a href="https://www.linkedin.com/in/vishal-tilokani-55b934282/">
     <img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=38bdf8" alt="LinkedIn" />
@@ -57,52 +56,26 @@
 
 ### ✦ Featured Projects
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>📊 <a href="https://github.com/vishaltilokani/supply-chain-performance-analysis">Supply Chain Performance Analysis</a></h4>
-      <p>End-to-end supply chain bottleneck analysis and late-delivery classification across 172K+ orders using Python visualization, SMOTE, and Random Forest.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=38bdf8" />
-        <img src="https://img.shields.io/badge/Pandas-0d1117?style=flat-square&logo=pandas&logoColor=38bdf8" />
-        <img src="https://img.shields.io/badge/Scikit--Learn-0d1117?style=flat-square&logo=scikit-learn&logoColor=38bdf8" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h4>✍️ <a href="https://github.com/vishaltilokani/signature-verification-ann">Signature Verification & Forgery Detection</a></h4>
-      <p>Intelligent signature authentication system built using Artificial Neural Networks (ANN) and MATLAB image feature extraction.</p>
-      <p>
-        <img src="https://img.shields.io/badge/MATLAB-0d1117?style=flat-square&logo=mathworks&logoColor=38bdf8" />
-        <img src="https://img.shields.io/badge/Neural%20Networks-0d1117?style=flat-square&logoColor=38bdf8" />
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>🛡️ <a href="https://github.com/vishaltilokani/AI-SOC-Copilot">AI-SOC-Copilot</a></h4>
-      <p>Automated security alert triage workflow built with Python and AI to accelerate incident classification and response.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=38bdf8" />
-        <img src="https://img.shields.io/badge/AI%20Automation-0d1117?style=flat-square&logoColor=38bdf8" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h4>🛒 <a href="https://github.com/vishaltilokani/DYMART">DYMART</a></h4>
-      <p>Full-stack e-commerce web application built with React, TypeScript, Flask, and Supabase.</p>
-      <p>
-        <img src="https://img.shields.io/badge/React-0d1117?style=flat-square&logo=react&logoColor=38bdf8" />
-        <img src="https://img.shields.io/badge/Flask-0d1117?style=flat-square&logo=flask&logoColor=38bdf8" />
-        <img src="https://img.shields.io/badge/Supabase-0d1117?style=flat-square&logo=supabase&logoColor=38bdf8" />
-      </p>
-    </td>
-  </tr>
-</table>
-
-- 🎮 **[PyQuizGame](https://github.com/vishaltilokani/pyquizgame):** Interactive web-based quiz application developed using Python and Flask.
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-<!-- Glowing Neon Contribution Snake / Activity Line -->
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vishaltilokani&bg_color=0d1117&color=38bdf8&line=38bdf8&point=ffffff&area=true&hide_border=false&border_color=38bdf8" width="100%" />
+  <a href="https://github.com/vishaltilokani/supply-chain-performance-analysis">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=vishaltilokani&repo=supply-chain-performance-analysis&bg_color=090d16&title_color=38bdf8&text_color=cbd5e1&icon_color=38bdf8&border_color=38bdf8&border_radius=12" alt="Supply Chain Performance Analysis" />
+  </a>
+  <a href="https://github.com/vishaltilokani/signature-verification-ann">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=vishaltilokani&repo=signature-verification-ann&bg_color=090d16&title_color=38bdf8&text_color=cbd5e1&icon_color=38bdf8&border_color=818cf8&border_radius=12" alt="Signature Verification ANN" />
+  </a>
+  <br/>
+  <a href="https://github.com/vishaltilokani/AI-SOC-Copilot">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=vishaltilokani&repo=AI-SOC-Copilot&bg_color=090d16&title_color=38bdf8&text_color=cbd5e1&icon_color=38bdf8&border_color=818cf8&border_radius=12" alt="AI-SOC-Copilot" />
+  </a>
+  <a href="https://github.com/vishaltilokani/DYMART">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=vishaltilokani&repo=DYMART&bg_color=090d16&title_color=38bdf8&text_color=cbd5e1&icon_color=38bdf8&border_color=38bdf8&border_radius=12" alt="DYMART" />
+  </a>
 </div>
+
+<br/>
+
+- 📊 **[Supply Chain Performance Analysis](https://github.com/vishaltilokani/supply-chain-performance-analysis):** End-to-end supply chain bottleneck and delay classification across 172K+ orders using Python data visualization, SMOTE, and Random Forest.
+- ✍️ **[Signature Verification & Forgery Detection](https://github.com/vishaltilokani/signature-verification-ann):** Intelligent signature authentication system built using Artificial Neural Networks (ANN) and MATLAB.
+- 🛡️ **[AI-SOC-Copilot](https://github.com/vishaltilokani/AI-SOC-Copilot):** Automated security alert triage workflow built with Python and AI.
+- 🛒 **[DYMART](https://github.com/vishaltilokani/DYMART):** Full-stack e-commerce web application built with React, TypeScript, Flask, and Supabase.
+- 🎮 **[PyQuizGame](https://github.com/vishaltilokani/pyquizgame):** Interactive web-based quiz application developed using Python and Flask.
