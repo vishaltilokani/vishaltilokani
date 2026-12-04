@@ -10,15 +10,116 @@
       <stop offset="50%" stop-color="#818cf8"/>
       <stop offset="100%" stop-color="#22d3ee"/>
     </linearGradient>
-    <radialGradient id="topGlow" cx="50%" cy="0%" r="70%">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.16"/>
+    <radialGradient id="centerAnnGlow" cx="50%" cy="55%" r="45%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28"/>
+      <stop offset="55%" stop-color="#818cf8" stop-opacity="0.14"/>
       <stop offset="100%" stop-color="#090d16" stop-opacity="0"/>
     </radialGradient>
+    <radialGradient id="pCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="45%" stop-color="#38bdf8" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="pIndigo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="45%" stop-color="#818cf8" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="nnBlur" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
   </defs>
 
   <!-- Outer Frame -->
   <rect x="4" y="4" width="892" height="422" rx="16" fill="url(#bgMain)" stroke="url(#outerGlow)" stroke-width="2"/>
-  <rect x="4" y="4" width="892" height="422" rx="16" fill="url(#topGlow)"/>
+  <rect x="4" y="4" width="892" height="422" rx="16" fill="url(#centerAnnGlow)"/>
+
+  <!-- CENTERED BACKGROUND ANN (Behind the 4 Project Cards) -->
+  <g opacity="0.65">
+    <!-- Input (x=210) -> Hidden (x=450) -->
+    <g stroke="#38bdf8" stroke-width="1.5" stroke-opacity="0.4">
+      <line x1="210" y1="130" x2="450" y2="95"/>
+      <line x1="210" y1="130" x2="450" y2="185"/>
+      <line x1="210" y1="130" x2="450" y2="275"/>
+      <line x1="210" y1="130" x2="450" y2="365"/>
+
+      <line x1="210" y1="230" x2="450" y2="95"/>
+      <line x1="210" y1="230" x2="450" y2="185"/>
+      <line x1="210" y1="230" x2="450" y2="275"/>
+      <line x1="210" y1="230" x2="450" y2="365"/>
+
+      <line x1="210" y1="330" x2="450" y2="95"/>
+      <line x1="210" y1="330" x2="450" y2="185"/>
+      <line x1="210" y1="330" x2="450" y2="275"/>
+      <line x1="210" y1="330" x2="450" y2="365"/>
+    </g>
+
+    <!-- Hidden (x=450) -> Output (x=690) -->
+    <g stroke="#818cf8" stroke-width="1.5" stroke-opacity="0.4">
+      <line x1="450" y1="95" x2="690" y2="175"/>
+      <line x1="450" y1="95" x2="690" y2="295"/>
+      <line x1="450" y1="185" x2="690" y2="175"/>
+      <line x1="450" y1="185" x2="690" y2="295"/>
+      <line x1="450" y1="275" x2="690" y2="175"/>
+      <line x1="450" y1="275" x2="690" y2="295"/>
+      <line x1="450" y1="365" x2="690" y2="175"/>
+      <line x1="450" y1="365" x2="690" y2="295"/>
+    </g>
+
+    <!-- Pulses -->
+    <circle r="7" fill="url(#pCyan)">
+      <animateMotion path="M 210 130 L 450 95" dur="2.0s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="7" fill="url(#pCyan)">
+      <animateMotion path="M 210 130 L 450 275" dur="2.5s" begin="0.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="7" fill="url(#pCyan)">
+      <animateMotion path="M 210 230 L 450 185" dur="1.8s" begin="0.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="7" fill="url(#pCyan)">
+      <animateMotion path="M 210 230 L 450 365" dur="2.3s" begin="0.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="7" fill="url(#pCyan)">
+      <animateMotion path="M 210 330 L 450 185" dur="2.6s" begin="0.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="7" fill="url(#pCyan)">
+      <animateMotion path="M 210 330 L 450 365" dur="2.1s" begin="0.1s" repeatCount="indefinite"/>
+    </circle>
+
+    <circle r="7.5" fill="url(#pIndigo)">
+      <animateMotion path="M 450 95 L 690 175" dur="1.9s" begin="0.3s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="7.5" fill="url(#pIndigo)">
+      <animateMotion path="M 450 185 L 690 175" dur="2.2s" begin="0.9s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="7.5" fill="url(#pIndigo)">
+      <animateMotion path="M 450 275 L 690 295" dur="1.8s" begin="0.6s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="7.5" fill="url(#pIndigo)">
+      <animateMotion path="M 450 365 L 690 295" dur="2.4s" begin="0.2s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Nodes -->
+    <g fill="#090d16" stroke="#38bdf8" stroke-width="2.5" filter="url(#nnBlur)">
+      <circle cx="210" cy="130" r="10"/>
+      <circle cx="210" cy="230" r="10"/>
+      <circle cx="210" cy="330" r="10"/>
+    </g>
+    <g fill="#090d16" stroke="#818cf8" stroke-width="2.5" filter="url(#nnBlur)">
+      <circle cx="450" cy="95" r="9.5"/>
+      <circle cx="450" cy="185" r="9.5"/>
+      <circle cx="450" cy="275" r="9.5"/>
+      <circle cx="450" cy="365" r="9.5"/>
+    </g>
+    <g fill="#090d16" stroke="#22d3ee" stroke-width="3" filter="url(#nnBlur)">
+      <circle cx="690" cy="175" r="11"><animate attributeName="r" values="10;12.5;10" dur="2s" repeatCount="indefinite"/></circle>
+      <circle cx="690" cy="295" r="11"><animate attributeName="r" values="12.5;10;12.5" dur="2s" repeatCount="indefinite"/></circle>
+    </g>
+  </g>
 
   <!-- Terminal Header Bar -->
   <text x="28" y="34" fill="#38bdf8" font-family="Fira Code, monospace" font-size="12" font-weight="700" letter-spacing="1.5">PROJECTS.LIST</text>
@@ -26,17 +127,17 @@
   <text x="872" y="34" text-anchor="end" fill="#94a3b8" font-family="Fira Code, monospace" font-size="12">4 featured projects</text>
   <line x1="24" y1="48" x2="876" y2="48" stroke="#1e293b" stroke-width="1.5"/>
 
-  <!-- CARD 1: Supply Chain Performance Analysis -->
+  <!-- CARD 1: Supply Chain Performance Analysis (Translucent Glass so ANN glows behind) -->
   <g transform="translate(24, 64)">
-    <rect width="416" height="164" rx="12" fill="#0b1120" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.5"/>
+    <rect width="416" height="164" rx="12" fill="#0b1120" fill-opacity="0.82" stroke="#38bdf8" stroke-opacity="0.6" stroke-width="1.5"/>
     <circle cx="16" cy="18" r="3.5" fill="#38bdf8"/>
     <text x="28" y="22" fill="#94a3b8" font-family="Fira Code, monospace" font-size="11">supply-chain-performance-analysis</text>
     <circle cx="398" cy="18" r="4" fill="#22c55e"/>
     <line x1="12" y1="32" x2="404" y2="32" stroke="#1e293b" stroke-width="1"/>
 
     <text x="16" y="58" fill="#38bdf8" font-family="Fira Code, monospace" font-size="16" font-weight="700">Supply Chain Analysis _</text>
-    <text x="16" y="82" fill="#cbd5e1" font-family="Segoe UI, sans-serif" font-size="12.5">End-to-end bottleneck &amp; late-delivery prediction</text>
-    <text x="16" y="100" fill="#cbd5e1" font-family="Segoe UI, sans-serif" font-size="12.5">on 172K+ orders using SMOTE &amp; Random Forest.</text>
+    <text x="16" y="82" fill="#e2e8f0" font-family="Segoe UI, sans-serif" font-size="12.5">End-to-end bottleneck &amp; late-delivery prediction</text>
+    <text x="16" y="100" fill="#e2e8f0" font-family="Segoe UI, sans-serif" font-size="12.5">on 172K+ orders using SMOTE &amp; Random Forest.</text>
 
     <rect x="16" y="120" width="68" height="24" rx="6" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.5"/>
     <text x="50" y="136" text-anchor="middle" fill="#7dd3fc" font-family="Fira Code, monospace" font-size="11">Python</text>
@@ -48,15 +149,15 @@
 
   <!-- CARD 2: Signature Verification ANN -->
   <g transform="translate(460, 64)">
-    <rect width="416" height="164" rx="12" fill="#0b1120" stroke="#818cf8" stroke-opacity="0.55" stroke-width="1.5"/>
+    <rect width="416" height="164" rx="12" fill="#0b1120" fill-opacity="0.82" stroke="#818cf8" stroke-opacity="0.6" stroke-width="1.5"/>
     <circle cx="16" cy="18" r="3.5" fill="#818cf8"/>
     <text x="28" y="22" fill="#94a3b8" font-family="Fira Code, monospace" font-size="11">signature-verification-ann</text>
     <circle cx="398" cy="18" r="4" fill="#22c55e"/>
     <line x1="12" y1="32" x2="404" y2="32" stroke="#1e293b" stroke-width="1"/>
 
     <text x="16" y="58" fill="#38bdf8" font-family="Fira Code, monospace" font-size="16" font-weight="700">Signature Verification _</text>
-    <text x="16" y="82" fill="#cbd5e1" font-family="Segoe UI, sans-serif" font-size="12.5">Intelligent signature authentication &amp; forgery</text>
-    <text x="16" y="100" fill="#cbd5e1" font-family="Segoe UI, sans-serif" font-size="12.5">detection using Artificial Neural Networks.</text>
+    <text x="16" y="82" fill="#e2e8f0" font-family="Segoe UI, sans-serif" font-size="12.5">Intelligent signature authentication &amp; forgery</text>
+    <text x="16" y="100" fill="#e2e8f0" font-family="Segoe UI, sans-serif" font-size="12.5">detection using Artificial Neural Networks.</text>
 
     <rect x="16" y="120" width="68" height="24" rx="6" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.5"/>
     <text x="50" y="136" text-anchor="middle" fill="#7dd3fc" font-family="Fira Code, monospace" font-size="11">MATLAB</text>
@@ -68,15 +169,15 @@
 
   <!-- CARD 3: AI-SOC-Copilot -->
   <g transform="translate(24, 244)">
-    <rect width="416" height="164" rx="12" fill="#0b1120" stroke="#818cf8" stroke-opacity="0.55" stroke-width="1.5"/>
+    <rect width="416" height="164" rx="12" fill="#0b1120" fill-opacity="0.82" stroke="#818cf8" stroke-opacity="0.6" stroke-width="1.5"/>
     <circle cx="16" cy="18" r="3.5" fill="#818cf8"/>
     <text x="28" y="22" fill="#94a3b8" font-family="Fira Code, monospace" font-size="11">AI-SOC-Copilot</text>
     <circle cx="398" cy="18" r="4" fill="#38bdf8"/>
     <line x1="12" y1="32" x2="404" y2="32" stroke="#1e293b" stroke-width="1"/>
 
     <text x="16" y="58" fill="#38bdf8" font-family="Fira Code, monospace" font-size="16" font-weight="700">AI-SOC-Copilot _</text>
-    <text x="16" y="82" fill="#cbd5e1" font-family="Segoe UI, sans-serif" font-size="12.5">Automated security alert triage workflow built</text>
-    <text x="16" y="100" fill="#cbd5e1" font-family="Segoe UI, sans-serif" font-size="12.5">with Python &amp; AI for rapid incident response.</text>
+    <text x="16" y="82" fill="#e2e8f0" font-family="Segoe UI, sans-serif" font-size="12.5">Automated security alert triage workflow built</text>
+    <text x="16" y="100" fill="#e2e8f0" font-family="Segoe UI, sans-serif" font-size="12.5">with Python &amp; AI for rapid incident response.</text>
 
     <rect x="16" y="120" width="68" height="24" rx="6" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.5"/>
     <text x="50" y="136" text-anchor="middle" fill="#7dd3fc" font-family="Fira Code, monospace" font-size="11">Python</text>
@@ -86,15 +187,15 @@
 
   <!-- CARD 4: DYMART -->
   <g transform="translate(460, 244)">
-    <rect width="416" height="164" rx="12" fill="#0b1120" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.5"/>
+    <rect width="416" height="164" rx="12" fill="#0b1120" fill-opacity="0.82" stroke="#38bdf8" stroke-opacity="0.6" stroke-width="1.5"/>
     <circle cx="16" cy="18" r="3.5" fill="#38bdf8"/>
     <text x="28" y="22" fill="#94a3b8" font-family="Fira Code, monospace" font-size="11">DYMART</text>
     <circle cx="398" cy="18" r="4" fill="#38bdf8"/>
     <line x1="12" y1="32" x2="404" y2="32" stroke="#1e293b" stroke-width="1"/>
 
     <text x="16" y="58" fill="#38bdf8" font-family="Fira Code, monospace" font-size="16" font-weight="700">DYMART _</text>
-    <text x="16" y="82" fill="#cbd5e1" font-family="Segoe UI, sans-serif" font-size="12.5">Full-stack e-commerce web application built</text>
-    <text x="16" y="100" fill="#cbd5e1" font-family="Segoe UI, sans-serif" font-size="12.5">with React, TypeScript, Flask, and Supabase.</text>
+    <text x="16" y="82" fill="#e2e8f0" font-family="Segoe UI, sans-serif" font-size="12.5">Full-stack e-commerce web application built</text>
+    <text x="16" y="100" fill="#e2e8f0" font-family="Segoe UI, sans-serif" font-size="12.5">with React, TypeScript, Flask, and Supabase.</text>
 
     <rect x="16" y="120" width="62" height="24" rx="6" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.5"/>
     <text x="47" y="136" text-anchor="middle" fill="#7dd3fc" font-family="Fira Code, monospace" font-size="11">React</text>
