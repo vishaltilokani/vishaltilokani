@@ -1,8 +1,17 @@
-<div align="center">
-  <a href="https://github.com/vishaltilokani">
-    <img src="./banner.svg" alt="Vishal Tilokani Banner" width="100%" />
-  </a>
-</div>
+<table>
+  <tr>
+    <td width="160" align="center" valign="middle">
+      <a href="https://github.com/vishaltilokani">
+        <img src="./avatar.png" width="145" alt="Vishal Tilokani" />
+      </a>
+    </td>
+    <td valign="middle">
+      <a href="https://github.com/vishaltilokani">
+        <img src="./banner.svg?v=3" alt="Vishal Tilokani Banner" width="100%" />
+      </a>
+    </td>
+  </tr>
+</table>
 
 <p align="center">
   <a href="https://github.com/vishaltilokani">
@@ -24,12 +33,9 @@
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-### ✦ About Me
-
-- 🔭 **Currently working on:** End-to-end Data Analytics, Machine Learning & AI automation projects
-- 🌱 **Passionate about:** Data Visualization, Predictive Modeling, Artificial Neural Networks (ANN), and turning raw data into actionable insights
-- 💼 **Looking for:** 3-month On-Site Internships in **Data Analytics, AI/ML, or Software Engineering**
-- 🎓 **Education:** B.Tech in Artificial Intelligence — Ramrao Adik Institute of Technology (Batch 2027)
+<div align="center">
+  <img src="./about.svg?v=1" alt="About Me" width="100%" />
+</div>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
