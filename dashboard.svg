@@ -1,0 +1,293 @@
+<svg width="900" height="835" viewBox="0 0 900 835" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="mainBg" x1="0" y1="0" x2="900" y2="835" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090d16"/>
+      <stop offset="50%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#090d16"/>
+    </linearGradient>
+    <linearGradient id="outerStroke" x1="0" y1="0" x2="900" y2="835" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+    <radialGradient id="giantHalo" cx="50%" cy="48%" r="52%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#818cf8" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#090d16" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="pulseCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="45%" stop-color="#38bdf8" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="pulseIndigo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="45%" stop-color="#818cf8" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="neon" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- UNIFIED OUTER CONTAINER -->
+  <rect x="4" y="4" width="892" height="827" rx="18" fill="url(#mainBg)" stroke="url(#outerStroke)" stroke-width="2"/>
+  <rect x="4" y="4" width="892" height="827" rx="18" fill="url(#giantHalo)"/>
+
+  <!-- ===================================================================== -->
+  <!-- FULL-HEIGHT VERTICAL NEURAL NETWORK (Spans About -> Stack -> Projects) -->
+  <!-- ===================================================================== -->
+  <g opacity="0.72">
+    <!-- Synapses: Top Input Layer (y=120) -> Middle Hidden Layer (y=360) -->
+    <g stroke="#38bdf8" stroke-width="1.4" stroke-opacity="0.32">
+      <line x1="230" y1="120" x2="180" y2="360"/>
+      <line x1="230" y1="120" x2="360" y2="360"/>
+      <line x1="230" y1="120" x2="540" y2="360"/>
+      <line x1="230" y1="120" x2="720" y2="360"/>
+
+      <line x1="450" y1="120" x2="180" y2="360"/>
+      <line x1="450" y1="120" x2="360" y2="360"/>
+      <line x1="450" y1="120" x2="540" y2="360"/>
+      <line x1="450" y1="120" x2="720" y2="360"/>
+
+      <line x1="670" y1="120" x2="180" y2="360"/>
+      <line x1="670" y1="120" x2="360" y2="360"/>
+      <line x1="670" y1="120" x2="540" y2="360"/>
+      <line x1="670" y1="120" x2="720" y2="360"/>
+    </g>
+
+    <!-- Synapses: Middle Hidden Layer (y=360) -> Bottom Output Layer (y=630) -->
+    <g stroke="#818cf8" stroke-width="1.5" stroke-opacity="0.34">
+      <line x1="180" y1="360" x2="290" y2="630"/>
+      <line x1="180" y1="360" x2="610" y2="630"/>
+
+      <line x1="360" y1="360" x2="290" y2="630"/>
+      <line x1="360" y1="360" x2="610" y2="630"/>
+
+      <line x1="540" y1="360" x2="290" y2="630"/>
+      <line x1="540" y1="360" x2="610" y2="630"/>
+
+      <line x1="720" y1="360" x2="290" y2="630"/>
+      <line x1="720" y1="360" x2="610" y2="630"/>
+    </g>
+
+    <!-- Top -> Middle Travelling Data Pulses -->
+    <circle r="7" fill="url(#pulseCyan)">
+      <animateMotion path="M 230 120 L 180 360" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="7" fill="url(#pulseCyan)">
+      <animateMotion path="M 230 120 L 540 360" dur="3.1s" begin="0.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="7" fill="url(#pulseCyan)">
+      <animateMotion path="M 450 120 L 360 360" dur="2.2s" begin="0.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="7" fill="url(#pulseCyan)">
+      <animateMotion path="M 450 120 L 720 360" dur="2.9s" begin="0.9s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="7" fill="url(#pulseCyan)">
+      <animateMotion path="M 670 120 L 360 360" dur="3.2s" begin="0.6s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="7" fill="url(#pulseCyan)">
+      <animateMotion path="M 670 120 L 720 360" dur="2.5s" begin="0.1s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Middle -> Bottom Travelling Data Pulses -->
+    <circle r="7.5" fill="url(#pulseIndigo)">
+      <animateMotion path="M 180 360 L 290 630" dur="2.3s" begin="0.3s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="7.5" fill="url(#pulseIndigo)">
+      <animateMotion path="M 360 360 L 610 630" dur="2.8s" begin="1.0s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="7.5" fill="url(#pulseIndigo)">
+      <animateMotion path="M 540 360 L 290 630" dur="2.6s" begin="0.7s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="7.5" fill="url(#pulseIndigo)">
+      <animateMotion path="M 720 360 L 610 630" dur="2.4s" begin="0.2s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Input Layer Nodes (Behind About Me) -->
+    <g fill="#090d16" stroke="#38bdf8" stroke-width="2.5" filter="url(#neon)">
+      <circle cx="230" cy="120" r="11"/>
+      <circle cx="450" cy="120" r="11"/>
+      <circle cx="670" cy="120" r="11"/>
+    </g>
+
+    <!-- Hidden Layer Nodes (Behind Tech Stack) -->
+    <g fill="#090d16" stroke="#818cf8" stroke-width="2.5" filter="url(#neon)">
+      <circle cx="180" cy="360" r="10.5"/>
+      <circle cx="360" cy="360" r="10.5"/>
+      <circle cx="540" cy="360" r="10.5"/>
+      <circle cx="720" cy="360" r="10.5"/>
+    </g>
+
+    <!-- Output Layer Nodes (Behind Featured Projects) -->
+    <g fill="#090d16" stroke="#22d3ee" stroke-width="3" filter="url(#neon)">
+      <circle cx="290" cy="630" r="13"><animate attributeName="r" values="12;15;12" dur="2.2s" repeatCount="indefinite"/></circle>
+      <circle cx="610" cy="630" r="13"><animate attributeName="r" values="15;12;15" dur="2.2s" repeatCount="indefinite"/></circle>
+    </g>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- SECTION 1: ABOUT ME (Frosted Glass Card Over Input Nodes)             -->
+  <!-- ===================================================================== -->
+  <g transform="translate(24, 24)">
+    <rect width="852" height="215" rx="14" fill="#090d16" fill-opacity="0.74" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1.2"/>
+    <text x="426" y="34" text-anchor="middle" fill="#38bdf8" font-family="Segoe UI, Ubuntu, sans-serif" font-size="18" font-weight="800" letter-spacing="1" filter="url(#neon)">✦ ABOUT ME ✦</text>
+    <line x1="30" y1="46" x2="822" y2="46" stroke="#1e293b" stroke-width="1"/>
+
+    <g text-anchor="middle" font-family="Segoe UI, Ubuntu, sans-serif" font-size="13.8" fill="#e2e8f0">
+      <text x="426" y="75">🔭 <tspan fill="#ffffff" font-weight="700">Currently working on:</tspan> End-to-end Data Analytics, Machine Learning &amp; AI automation projects</text>
+      <text x="426" y="105">🌱 <tspan fill="#ffffff" font-weight="700">Passionate about:</tspan> Data Visualization, Predictive Modeling &amp; Artificial Neural Networks (ANN)</text>
+      <text x="426" y="135">💼 <tspan fill="#ffffff" font-weight="700">Looking for:</tspan> 3-month On-Site Internships in <tspan fill="#38bdf8" font-weight="700">Data Analytics, AI/ML &amp; Software Engineering</tspan></text>
+      <text x="426" y="165">🎓 <tspan fill="#ffffff" font-weight="700">Education:</tspan> B.Tech in Artificial Intelligence — Ramrao Adik Institute of Technology (Batch 2027)</text>
+      <text x="426" y="193">🏅 <tspan fill="#ffffff" font-weight="700">Certifications:</tspan> AWS Cloud Foundations &amp; Data Analytics Job Simulations</text>
+    </g>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- SECTION 2: LANGUAGES, LIBRARIES & TOOLS (Over Hidden Layer)           -->
+  <!-- ===================================================================== -->
+  <g transform="translate(24, 265)">
+    <rect width="852" height="142" rx="14" fill="#090d16" fill-opacity="0.72" stroke="#818cf8" stroke-opacity="0.35" stroke-width="1.2"/>
+    <text x="426" y="32" text-anchor="middle" fill="#818cf8" font-family="Segoe UI, Ubuntu, sans-serif" font-size="17" font-weight="800" letter-spacing="1" filter="url(#neon)">✦ LANGUAGES, LIBRARIES &amp; TOOLS ✦</text>
+    <line x1="30" y1="44" x2="822" y2="44" stroke="#1e293b" stroke-width="1"/>
+
+    <!-- Row 1 Pills -->
+    <g font-family="Fira Code, monospace" font-size="12" fill="#7dd3fc" text-anchor="middle">
+      <rect x="46" y="58" width="96" height="30" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.55"/>
+      <text x="94" y="77">Python</text>
+
+      <rect x="154" y="58" width="96" height="30" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.55"/>
+      <text x="202" y="77">Pandas</text>
+
+      <rect x="262" y="58" width="96" height="30" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.55"/>
+      <text x="310" y="77">NumPy</text>
+
+      <rect x="370" y="58" width="126" height="30" rx="8" fill="#0f172a" stroke="#818cf8" stroke-opacity="0.55"/>
+      <text x="433" y="77">Scikit-Learn</text>
+
+      <rect x="508" y="58" width="114" height="30" rx="8" fill="#0f172a" stroke="#818cf8" stroke-opacity="0.55"/>
+      <text x="565" y="77">Matplotlib</text>
+
+      <rect x="634" y="58" width="96" height="30" rx="8" fill="#0f172a" stroke="#22d3ee" stroke-opacity="0.55"/>
+      <text x="682" y="77">Seaborn</text>
+
+      <rect x="742" y="58" width="64" height="30" rx="8" fill="#0f172a" stroke="#22d3ee" stroke-opacity="0.55"/>
+      <text x="774" y="77">ANN</text>
+    </g>
+
+    <!-- Row 2 Pills -->
+    <g font-family="Fira Code, monospace" font-size="12" fill="#a5b4fc" text-anchor="middle">
+      <rect x="66" y="98" width="104" height="30" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.5"/>
+      <text x="118" y="117">Jupyter</text>
+
+      <rect x="182" y="98" width="124" height="30" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.5"/>
+      <text x="244" y="117">Google Colab</text>
+
+      <rect x="318" y="98" width="94" height="30" rx="8" fill="#0f172a" stroke="#818cf8" stroke-opacity="0.5"/>
+      <text x="365" y="117">MATLAB</text>
+
+      <rect x="424" y="98" width="84" height="30" rx="8" fill="#0f172a" stroke="#818cf8" stroke-opacity="0.5"/>
+      <text x="466" y="117">Flask</text>
+
+      <rect x="520" y="98" width="84" height="30" rx="8" fill="#0f172a" stroke="#22d3ee" stroke-opacity="0.5"/>
+      <text x="562" y="117">React</text>
+
+      <rect x="616" y="98" width="102" height="30" rx="8" fill="#0f172a" stroke="#22d3ee" stroke-opacity="0.5"/>
+      <text x="667" y="117">Supabase</text>
+
+      <rect x="730" y="98" width="56" height="30" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.5"/>
+      <text x="758" y="117">Git</text>
+    </g>
+  </g>
+
+  <!-- ===================================================================== -->
+  <!-- SECTION 3: FEATURED PROJECTS (Frosted Cards Over Output Layer)        -->
+  <!-- ===================================================================== -->
+  <g transform="translate(24, 433)">
+    <text x="2" y="20" fill="#38bdf8" font-family="Fira Code, monospace" font-size="13" font-weight="700" letter-spacing="1.5">✦ FEATURED PROJECTS</text>
+    <text x="850" y="20" text-anchor="end" fill="#64748b" font-family="Fira Code, monospace" font-size="12">./projects.sh --all</text>
+
+    <!-- CARD 1: Supply Chain Performance Analysis -->
+    <g transform="translate(0, 34)">
+      <rect width="416" height="164" rx="12" fill="#0b1120" fill-opacity="0.78" stroke="#38bdf8" stroke-opacity="0.6" stroke-width="1.5"/>
+      <circle cx="16" cy="18" r="3.5" fill="#38bdf8"/>
+      <text x="28" y="22" fill="#94a3b8" font-family="Fira Code, monospace" font-size="11">supply-chain-performance-analysis</text>
+      <circle cx="398" cy="18" r="4" fill="#22c55e"/>
+      <line x1="12" y1="32" x2="404" y2="32" stroke="#1e293b" stroke-width="1"/>
+
+      <text x="16" y="58" fill="#38bdf8" font-family="Fira Code, monospace" font-size="16" font-weight="700">Supply Chain Analysis _</text>
+      <text x="16" y="82" fill="#e2e8f0" font-family="Segoe UI, sans-serif" font-size="12.5">End-to-end bottleneck &amp; late-delivery prediction</text>
+      <text x="16" y="100" fill="#e2e8f0" font-family="Segoe UI, sans-serif" font-size="12.5">on 172K+ orders using SMOTE &amp; Random Forest.</text>
+
+      <rect x="16" y="120" width="68" height="24" rx="6" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.5"/>
+      <text x="50" y="136" text-anchor="middle" fill="#7dd3fc" font-family="Fira Code, monospace" font-size="11">Python</text>
+      <rect x="92" y="120" width="96" height="24" rx="6" fill="#0f172a" stroke="#818cf8" stroke-opacity="0.5"/>
+      <text x="140" y="136" text-anchor="middle" fill="#a5b4fc" font-family="Fira Code, monospace" font-size="11">Scikit-Learn</text>
+      <rect x="196" y="120" width="68" height="24" rx="6" fill="#0f172a" stroke="#22d3ee" stroke-opacity="0.5"/>
+      <text x="230" y="136" text-anchor="middle" fill="#67e8f9" font-family="Fira Code, monospace" font-size="11">Pandas</text>
+    </g>
+
+    <!-- CARD 2: Signature Verification ANN -->
+    <g transform="translate(436, 34)">
+      <rect width="416" height="164" rx="12" fill="#0b1120" fill-opacity="0.78" stroke="#818cf8" stroke-opacity="0.6" stroke-width="1.5"/>
+      <circle cx="16" cy="18" r="3.5" fill="#818cf8"/>
+      <text x="28" y="22" fill="#94a3b8" font-family="Fira Code, monospace" font-size="11">signature-verification-ann</text>
+      <circle cx="398" cy="18" r="4" fill="#22c55e"/>
+      <line x1="12" y1="32" x2="404" y2="32" stroke="#1e293b" stroke-width="1"/>
+
+      <text x="16" y="58" fill="#38bdf8" font-family="Fira Code, monospace" font-size="16" font-weight="700">Signature Verification _</text>
+      <text x="16" y="82" fill="#e2e8f0" font-family="Segoe UI, sans-serif" font-size="12.5">Intelligent signature authentication &amp; forgery</text>
+      <text x="16" y="100" fill="#e2e8f0" font-family="Segoe UI, sans-serif" font-size="12.5">detection using Artificial Neural Networks.</text>
+
+      <rect x="16" y="120" width="68" height="24" rx="6" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.5"/>
+      <text x="50" y="136" text-anchor="middle" fill="#7dd3fc" font-family="Fira Code, monospace" font-size="11">MATLAB</text>
+      <rect x="92" y="120" width="52" height="24" rx="6" fill="#0f172a" stroke="#818cf8" stroke-opacity="0.5"/>
+      <text x="118" y="136" text-anchor="middle" fill="#a5b4fc" font-family="Fira Code, monospace" font-size="11">ANN</text>
+      <rect x="152" y="120" width="110" height="24" rx="6" fill="#0f172a" stroke="#22d3ee" stroke-opacity="0.5"/>
+      <text x="207" y="136" text-anchor="middle" fill="#67e8f9" font-family="Fira Code, monospace" font-size="11">Deep Learning</text>
+    </g>
+
+    <!-- CARD 3: AI-SOC-Copilot -->
+    <g transform="translate(0, 214)">
+      <rect width="416" height="164" rx="12" fill="#0b1120" fill-opacity="0.78" stroke="#818cf8" stroke-opacity="0.6" stroke-width="1.5"/>
+      <circle cx="16" cy="18" r="3.5" fill="#818cf8"/>
+      <text x="28" y="22" fill="#94a3b8" font-family="Fira Code, monospace" font-size="11">AI-SOC-Copilot</text>
+      <circle cx="398" cy="18" r="4" fill="#38bdf8"/>
+      <line x1="12" y1="32" x2="404" y2="32" stroke="#1e293b" stroke-width="1"/>
+
+      <text x="16" y="58" fill="#38bdf8" font-family="Fira Code, monospace" font-size="16" font-weight="700">AI-SOC-Copilot _</text>
+      <text x="16" y="82" fill="#e2e8f0" font-family="Segoe UI, sans-serif" font-size="12.5">Automated security alert triage workflow built</text>
+      <text x="16" y="100" fill="#e2e8f0" font-family="Segoe UI, sans-serif" font-size="12.5">with Python &amp; AI for rapid incident response.</text>
+
+      <rect x="16" y="120" width="68" height="24" rx="6" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.5"/>
+      <text x="50" y="136" text-anchor="middle" fill="#7dd3fc" font-family="Fira Code, monospace" font-size="11">Python</text>
+      <rect x="92" y="120" width="96" height="24" rx="6" fill="#0f172a" stroke="#818cf8" stroke-opacity="0.5"/>
+      <text x="140" y="136" text-anchor="middle" fill="#a5b4fc" font-family="Fira Code, monospace" font-size="11">AI Security</text>
+    </g>
+
+    <!-- CARD 4: DYMART -->
+    <g transform="translate(436, 214)">
+      <rect width="416" height="164" rx="12" fill="#0b1120" fill-opacity="0.78" stroke="#38bdf8" stroke-opacity="0.6" stroke-width="1.5"/>
+      <circle cx="16" cy="18" r="3.5" fill="#38bdf8"/>
+      <text x="28" y="22" fill="#94a3b8" font-family="Fira Code, monospace" font-size="11">DYMART</text>
+      <circle cx="398" cy="18" r="4" fill="#38bdf8"/>
+      <line x1="12" y1="32" x2="404" y2="32" stroke="#1e293b" stroke-width="1"/>
+
+      <text x="16" y="58" fill="#38bdf8" font-family="Fira Code, monospace" font-size="16" font-weight="700">DYMART _</text>
+      <text x="16" y="82" fill="#e2e8f0" font-family="Segoe UI, sans-serif" font-size="12.5">Full-stack e-commerce web application built</text>
+      <text x="16" y="100" fill="#e2e8f0" font-family="Segoe UI, sans-serif" font-size="12.5">with React, TypeScript, Flask, and Supabase.</text>
+
+      <rect x="16" y="120" width="62" height="24" rx="6" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.5"/>
+      <text x="47" y="136" text-anchor="middle" fill="#7dd3fc" font-family="Fira Code, monospace" font-size="11">React</text>
+      <rect x="86" y="120" width="62" height="24" rx="6" fill="#0f172a" stroke="#818cf8" stroke-opacity="0.5"/>
+      <text x="117" y="136" text-anchor="middle" fill="#a5b4fc" font-family="Fira Code, monospace" font-size="11">Flask</text>
+      <rect x="156" y="120" width="82" height="24" rx="6" fill="#0f172a" stroke="#22d3ee" stroke-opacity="0.5"/>
+      <text x="197" y="136" text-anchor="middle" fill="#67e8f9" font-family="Fira Code, monospace" font-size="11">Supabase</text>
+    </g>
+  </g>
+</svg>
